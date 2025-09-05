@@ -5,7 +5,7 @@
 # typora-root-url
 
 ```yaml
-typora-root-url: /Volumes/硬盘/Code/docs/docs/public
+typora-root-url: /Users/huangbinghui/代码/docs/docs/public
 ```
 
 例如, 在YAML Front Matters输入 `typora-root-url:/User/Abner/Website/typora.io/` , 然后在Typora中 `![alt](/blog/img/test.png)` 图片引用会被自动处理成 `![alt](file:///User/Abner/Website/typora.io/blog/img/test.png)` .

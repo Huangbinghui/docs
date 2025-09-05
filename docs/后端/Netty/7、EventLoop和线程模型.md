@@ -1,6 +1,6 @@
 ---
 typora-copy-images-to: ../../public
-typora-root-url: /Volumes/硬盘/Code/docs/docs/public
+typora-root-url: /Users/huangbinghui/代码/docs/docs/public
 ---
 ## 线程模型概述
 
