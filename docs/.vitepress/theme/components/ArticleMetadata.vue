@@ -97,7 +97,7 @@
         <span v-for="(category, index) in categories" :key="index">
           <a
             href="javascript:void(0);"
-            @click="goToLink('/archives', 'category', category)"
+            @click="goToLink('/docs/archives', 'category', category)"
             target="_self"
             :title="category"
             >{{ category }}</a
@@ -123,7 +123,7 @@
         <span v-for="(tag, index) in tags" :key="index">
           <a
             href="javascript:void(0);"
-            @click="goToLink('/archives', 'tag', tag)"
+            @click="goToLink('/docs/archives', 'tag', tag)"
             target="_self"
             :title="tag"
             >{{ tag }}</a

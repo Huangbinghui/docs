@@ -22,7 +22,7 @@
       <div class="year">
         <img
           class="chinese-zodiac"
-          @click="goToLink('/archives', 'year', year.replace('年', ''))"
+          @click="goToLink('/docs/archives', 'year', year.replace('年', ''))"
           :src="
             '/docs/chinese-zodiac/' +
             getChineseZodiac(year.replace('年', '')) +
@@ -43,7 +43,7 @@
               <svg
                 v-if="article.categories && article.categories.includes('Bug万象集')"
                 @click="
-                  goToLink('/archives', 'category', article.categories[0])
+                  goToLink('/docs/archives', 'category', article.categories[0])
                 "
                 role="img"
                 viewBox="0 0 48 48"
@@ -65,7 +65,7 @@
               <svg
                 v-else-if="article.categories  && article.categories.includes('杂碎逆袭史')"
                 @click="
-                  goToLink('/archives', 'category', article.categories[0])
+                  goToLink('/docs/archives', 'category', article.categories[0])
                 "
                 role="img"
                 viewBox="0 0 48 48"
@@ -87,7 +87,7 @@
               <svg
                 v-else-if="article.categories && article.categories.includes('方案春秋志')"
                 @click="
-                  goToLink('/archives', 'category', article.categories[0])
+                  goToLink('/docs/archives', 'category', article.categories[0])
                 "
                 role="img"
                 viewBox="0 0 48 48"
@@ -109,7 +109,7 @@
               <svg
                 v-else
                 @click="
-                  goToLink('/archives', 'category', article.categories[0])
+                  goToLink('/docs/archives', 'category', article.categories[0])
                 "
                 role="img"
                 viewBox="0 0 48 48"
@@ -126,7 +126,7 @@
                 <path d="M24 41H8V6h32v17"></path>
                 <path d="M30 29h11v13l-5.5-3.5L30 42V29Z"></path>
               </svg>
-              <a :href="article.path" class="title" target="_blank">{{
+              <a :href="'/docs/' + article.path" class="title" target="_blank">{{
                 article.title
               }}</a>
               <br />
