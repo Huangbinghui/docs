@@ -73,12 +73,18 @@
   --vp-c-danger-soft: var(--vp-c-red-soft);
 }
 
-img {
+/* 图片居中与限宽只作用于正文内容，避免影响导航 logo、归档图标等非正文图片 */
+.vp-doc img {
   @apply mx-auto max-w-2xl;
 }
 
-.dark img {
+.dark .vp-doc img {
   @apply invert-85 hue-rotate-180;
+}
+
+/* 首页 Hero 图标保持原色，避免暗色模式被整体反色 */
+.dark .VPHero img {
+  @apply invert-0 hue-rotate-0;
 }
 
 /**

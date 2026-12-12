@@ -1,3 +1,10 @@
+---
+title: xargs
+categories:
+  - 后端
+date: '2024-09-23'
+description: xargs 命令使用
+---
 ### xargs命令教程
 
 

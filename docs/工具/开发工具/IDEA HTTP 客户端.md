@@ -1,3 +1,10 @@
+---
+title: IDEA HTTP 客户端
+categories:
+  - 工具
+date: '2026-03-05'
+description: IDEA HTTP 客户端使用指南
+---
 # 循环
 
 ```js

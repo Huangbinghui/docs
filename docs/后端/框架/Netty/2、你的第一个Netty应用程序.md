@@ -1,6 +1,10 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 2. 你的第一个Netty应用程序
+categories:
+  - 后端
+date: '2025-01-12'
 ---
 # Netty 客户端/服务器概览
 

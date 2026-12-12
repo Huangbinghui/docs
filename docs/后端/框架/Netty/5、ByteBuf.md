@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 5. ByteBuf
+categories:
+  - 后端
+date: '2025-01-12'
+description: '[第6章 ChannelHandler](./框架/Netty/6、ChannelHandler和ChannelPipeline)'
 ---
 正如前面所提到的,网络数据的基本单位总是字节。Java NIO 提供了 ByteBuffer 作为它的字节容器,但是这个类使用起来过于复杂,而且也有些繁琐。
 

@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 11. 预置的ChannelHandler和编解码器
+categories:
+  - 后端
+date: '2024-08-16'
+description: '[第12章 WebSocket](./框架/Netty/12、WebSocket)'
 ---
 
 ## 通过SSL/TLS保护Netty应用程序

@@ -1,12 +1,14 @@
+import { base } from "./base.js";
+
 export const head = [
-    ["link", {rel: "icon", href: "/docs/favicon.ico"}],
+    ["link", {rel: "icon", href: base + "favicon.ico"}],
     [
         "link",
         {
             rel: "icon",
             type: "image/png",
             size: "16x16",
-            href: "/docs/favicon-16x16.png",
+            href: base + "favicon-16x16.png",
         },
     ],
     [
@@ -15,7 +17,7 @@ export const head = [
             rel: "icon",
             type: "image/png",
             size: "32x32",
-            href: "/docs/favicon-32x32.png",
+            href: base + "favicon-32x32.png",
         },
     ],
     [
@@ -24,7 +26,7 @@ export const head = [
             rel: "apple-touch-icon",
             type: "image/png",
             size: "32x32",
-            href: "/docs/apple-touch-icon.png",
+            href: base + "apple-touch-icon.png",
         },
     ],
 ]

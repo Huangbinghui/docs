@@ -1,3 +1,10 @@
+---
+title: GDB
+categories:
+  - 后端
+date: '2024-11-28'
+description: GDB 调试指南
+---
 ## 安装gdb并调试程序
 
 ```shell

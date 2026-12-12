@@ -1,6 +1,10 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: SOLID原则
+categories:
+  - 后端
+date: '2024-10-18'
 ---
 
 ## 什么是SOLID原则

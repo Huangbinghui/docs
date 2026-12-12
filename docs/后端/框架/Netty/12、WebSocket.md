@@ -1,6 +1,10 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 12. WebSocket
+categories:
+  - 后端
+date: '2025-01-12'
 ---
 
  

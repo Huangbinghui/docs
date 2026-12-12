@@ -1,30 +1,30 @@
+import { withBase } from "vitepress";
+
 /**
- * 获取 URL 路径中的指定参数
- *
- * @param paramName 参数名
- * @returns 参数值
+ * 归档页地址（自动带上站点 base）
  */
-export function getQueryParam(paramName) {
-  const reg = new RegExp("(^|&)"+ paramName +"=([^&]*)(&|$)");
-  let value = decodeURIComponent(window.location.search.substr(1)).match(reg);
-  if (value != null) {
-    return unescape(value[2]);
-  } 
-  return null;
+export function getArchivePage() {
+  return withBase("/归档/Archive.html");
 }
 
 /**
- * 跳转到指定链接
+ * 构造归档页筛选链接，例如 /docs/归档/Archive.html?year=2026
  *
  * @param paramName 参数名
  * @param paramValue 参数值
  */
-export function goToLink(url, paramName, paramValue) {
-  if (paramName) {
-    window.location.href = url + '?' + paramName + '=' + paramValue;
-  } else {
-    window.location.href = url;
-  }
+export function archiveLink(paramName, paramValue) {
+  const page = getArchivePage();
+  if (!paramName) return page;
+  return page + "?" + paramName + "=" + encodeURIComponent(paramValue);
+}
+
+/**
+ * 生肖图片地址（自动带上站点 base）
+ */
+export function zodiacSrc(year) {
+  const y = String(year).replace("年", "");
+  return withBase("/chinese-zodiac/" + getChineseZodiac(y) + ".svg");
 }
 
 export function getChineseZodiac(year) {

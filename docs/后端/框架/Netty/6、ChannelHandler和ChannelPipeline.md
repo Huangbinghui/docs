@@ -1,6 +1,10 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 6. ChannelHandler和ChannelPipeline
+categories:
+  - 后端
+date: '2025-01-12'
 ---
 ## ChannelHandler 家族
 

@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 1. Netty异步和事件驱动
+categories:
+  - 后端
+date: '2025-01-12'
+description: '[第2章 第一个应用程序](./框架/Netty/2、你的第一个Netty应用程序)'
 ---
 # Java 网络编程
 

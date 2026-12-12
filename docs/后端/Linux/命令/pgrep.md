@@ -1,3 +1,10 @@
+---
+title: pgrep
+categories:
+  - 后端
+date: '2024-09-23'
+description: pgrep 命令使用
+---
 ### pgrep
 
 pgrep命令允许你根据进程名称或其他属性来查找进程。

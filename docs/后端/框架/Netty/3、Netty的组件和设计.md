@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 3. Netty的组件和设计
+categories:
+  - 后端
+date: '2025-01-12'
+description: '[第4章 传输](./框架/Netty/4、传输)'
 ---
 # Channel、EventLoop 和 ChannelFuture
 

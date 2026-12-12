@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 7. EventLoop和线程模型
+categories:
+  - 后端
+date: '2025-01-12'
+description: '[第8章 引导](./框架/Netty/8、引导)'
 ---
 ## 线程模型概述
 
@@ -163,7 +168,7 @@ future.cancel(mayInterruptIfRunning);// 取消该任务, 防止它再次运行
 
 ![图 7-3  EventLoop 的执行逻辑](/Netty实战_page_120_1.png)
 
-我们之前已经阐明了不要阻塞当前 I/O 线程的重要性。我们再以另一种方式重申一次: “永远不要将一个长时间运行的任务放入到执行队列中, 因为它将阻塞需要在同一线程上执行的任何其他任务。 ”如果必须要进行阻塞调用或者执行长时间运行的任务,我们建议使用一个专门的EventExecutor。 ( 见 [6.2.1 节](/后端/Netty/6、ChannelHandler和ChannelPipeline#ChannelHandler的执行和阻塞)的“ChannelHandler 的执行和阻塞” ) 。
+我们之前已经阐明了不要阻塞当前 I/O 线程的重要性。我们再以另一种方式重申一次: “永远不要将一个长时间运行的任务放入到执行队列中, 因为它将阻塞需要在同一线程上执行的任何其他任务。 ”如果必须要进行阻塞调用或者执行长时间运行的任务,我们建议使用一个专门的EventExecutor。 ( 见 [6.2.1 节](/后端/框架/Netty/6、ChannelHandler和ChannelPipeline) 的“ChannelHandler 的执行和阻塞” ) 。
 
  除了这种受限的场景, 如同传输所采用的不同的事件处理实现一样, 所使用的线程模型也可以强烈地影响到排队的任务对整体系统性能的影响。 (如同我们在第 4 章中所看到的, 使用 Netty 可以轻松地切换到不同的传输实现,而不需要修改你的代码库。 )
 

@@ -1,6 +1,10 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: Validation
+categories:
+  - 后端
+date: '2025-03-05'
 ---
 
 # Spring Boot字段验证

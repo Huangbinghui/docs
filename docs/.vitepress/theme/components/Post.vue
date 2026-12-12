@@ -1,48 +1,50 @@
 <script setup>
-import { useRouter, withBase } from "vitepress";
-const props = defineProps(["title", "link", "createtime", "tags"]);
-const link = withBase(props.link)
-const router = useRouter()
+import { computed } from "vue";
+import { withBase } from "vitepress";
 
-const toLink = () => {
-  router.go(link)
-}
+const props = defineProps({
+  title: { type: String, required: true },
+  link: { type: String, required: true },
+  category: { type: String, default: "" },
+  date: { type: String, default: "" },
+  summary: { type: String, default: "" },
+});
+
+const href = computed(() => withBase(props.link));
 </script>
 
 <template>
-  <div
-    class="flex flex-col justify-between rounded-lg border dark:border-none p-4 text-base hover:shadow-sm hover:-translate-y-1 transition-all hover:cursor-pointer bg-gradient-to-r from-teal-400 to-blue-500 hover:from-teal-500 hover:to-blue-600" @click="toLink"
+  <a
+    :href="href"
+    class="group flex h-full flex-col rounded-xl border border-[var(--vp-c-divider)] bg-[var(--vp-c-bg-soft)] p-5 transition duration-200 hover:-translate-y-0.5 hover:border-[var(--vp-c-brand-1)] hover:shadow-lg"
   >
-    <span
-      class="font-bold text-primary leading-5 line-clamp2 overflow-ellipsis h-10 mb-4 sm:mb-6"
-      >{{ props.title }}</span
-    >
-    <!-- 头像用户名 -->
-    <div class="flex space-x-2 items-center">
-      <div class="flex">
-        <button class="transform transition-all cursor-pointer ml-0">
-          <div class="rounded-full h-8 w-8 bg-secondary">
-            <img class="rounded-full h-8 w-8" :src="withBase('/avatar.jpg')" alt="头像" />
-          </div>
-        </button>
-      </div>
-      <div class="flex flex-col justify-center">
-        <span class="text-sm text-primary">
-          <button class="h-8">Herberth</button>
-        </span>
-      </div>
+    <div class="flex items-center gap-2 text-xs">
+      <span
+        v-if="category"
+        class="rounded-full bg-[var(--vp-c-brand-soft)] px-2 py-0.5 font-medium text-[var(--vp-c-brand-1)]"
+      >
+        {{ category }}
+      </span>
+      <time v-if="date" class="text-[var(--vp-c-text-2)]">{{ date }}</time>
     </div>
 
-    <!-- 创建时间和标签 -->
-    <div class="flex justify-between mt-4 sm:mt-8">
-      <span class="text-xs text-muted-foreground"> {{ props.createtime }}</span>
-      <div class="flex space-x-2">
-        <span
-          class="flex items-center text-[9px] uppercase font-semibold text-purple-500"
-        >
-          {{ props.tags }}
-        </span>
-      </div>
-    </div>
-  </div>
+    <h3
+      class="mt-3 line-clamp-2 text-base font-semibold leading-snug text-[var(--vp-c-text-1)] transition group-hover:text-[var(--vp-c-brand-1)]"
+    >
+      {{ title }}
+    </h3>
+
+    <p
+      v-if="summary"
+      class="mt-2 line-clamp-2 text-sm leading-relaxed text-[var(--vp-c-text-2)]"
+    >
+      {{ summary }}
+    </p>
+
+    <span
+      class="mt-auto pt-4 text-sm font-medium text-[var(--vp-c-text-2)] transition group-hover:text-[var(--vp-c-brand-1)]"
+    >
+      阅读全文 →
+    </span>
+  </a>
 </template>

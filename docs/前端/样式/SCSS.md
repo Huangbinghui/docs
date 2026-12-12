@@ -1,5 +1,10 @@
 ---
 typora-copy-images-to: ./../images
+title: SCSS
+categories:
+  - 前端
+date: '2024-10-23'
+description: SCSS 语法指南
 ---
 
 ## 变量

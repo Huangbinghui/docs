@@ -11,6 +11,7 @@ import {
 import {
   NolebaseHighlightTargetedHeading,
 } from '@nolebase/vitepress-plugin-highlight-targeted-heading/client'
+import HeroActions from './HeroActions.vue'
 
 const { Layout } = DefaultTheme
 const { isDark } = useData()
@@ -59,6 +60,9 @@ provide('toggle-appearance', async ({ clientX: x, clientY: y }: MouseEvent) => {
     </template>
     <template #layout-top>
       <NolebaseHighlightTargetedHeading/>
+    </template>
+    <template #home-hero-actions-after>
+      <HeroActions/>
     </template>
   </Layout>
 </template>

@@ -1,3 +1,10 @@
+---
+title: dump命令
+categories:
+  - 后端
+date: '2024-10-23'
+description: Oracle dump 命令
+---
 ## 使用EXPDP导出数据
 
 ```shell

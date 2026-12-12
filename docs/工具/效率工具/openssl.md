@@ -1,3 +1,10 @@
+---
+title: openssl
+categories:
+  - 工具
+date: '2025-06-30'
+description: OpenSSL 使用指南
+---
 ## openssl生成RSA秘钥证书
 
 **2.1 生成RSA私钥(无加密)**

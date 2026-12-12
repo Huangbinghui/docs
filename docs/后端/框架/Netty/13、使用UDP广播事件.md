@@ -1,6 +1,11 @@
 ---
 typora-copy-images-to: ../../public
 typora-root-url: /Users/huangbinghui/代码/docs/docs/public
+title: 13. 使用UDP广播事件
+categories:
+  - 后端
+date: '2025-01-12'
+description: '[第14章 案例研究一](./框架/Netty/14、案例研究一)'
 ---
 
 ## UDP的基础知识

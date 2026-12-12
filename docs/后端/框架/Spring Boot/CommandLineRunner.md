@@ -1,3 +1,10 @@
+---
+title: CommandLineRunner
+categories:
+  - 后端
+date: '2024-12-10'
+description: '[BeanPostProcessor](./框架/Spring Boot/BeanPostProcessor)'
+---
 # CommandLineRunner 或 ApplicationRunner
 
 CommandLineRunner和ApplicationRunner可以在Spring启动之后运行一些代码。

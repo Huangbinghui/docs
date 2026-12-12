@@ -24,7 +24,7 @@ export const themeConfig = {
     lastUpdatedText: '最后更新', // 最后更新时间文本配置, 需先配置lastUpdated为true
     articleMetadataConfig: {
         author: 'Herberth', // 文章全局默认作者名称
-        authorLink: '/about/me', // 点击作者名时默认跳转的链接
+        authorLink: '/关于/me.html', // 点击作者名时默认跳转的链接（由 ArticleMetadata 补 base）
         showViewCount: false, // 是否显示文章阅读数, 需要在 docs/.vitepress/theme/api/config.js 及 interface.js 配置好相应 API 接口
     },
 }

@@ -95,13 +95,7 @@
       </span>
       <span class="meta-content">
         <span v-for="(category, index) in categories" :key="index">
-          <a
-            href="javascript:void(0);"
-            @click="goToLink('/docs/archives', 'category', category)"
-            target="_self"
-            :title="category"
-            >{{ category }}</a
-          >
+          <a :href="archiveLink('category', category)" :title="category">{{ category }}</a>
           <span v-if="index != categories.length - 1">, </span>
         </span>
       </span>
@@ -121,13 +115,7 @@
       </span>
       <span class="meta-content">
         <span v-for="(tag, index) in tags" :key="index">
-          <a
-            href="javascript:void(0);"
-            @click="goToLink('/docs/archives', 'tag', tag)"
-            target="_self"
-            :title="tag"
-            >{{ tag }}</a
-          >
+          <a :href="archiveLink('tag', tag)" :title="tag">{{ tag }}</a>
           <span v-if="index != tags.length - 1">, </span>
         </span>
       </span>
@@ -137,7 +125,8 @@
 
 <script lang="ts" setup>
 import { reactive, toRefs } from "vue";
-import { useData } from "vitepress";
+import { useData, withBase } from "vitepress";
+import { archiveLink } from "../utils/utils";
 import dayjs from "dayjs";
 import "dayjs/locale/zh-cn";
 import relativeTime from "dayjs/plugin/relativeTime";
@@ -155,17 +144,29 @@ const props = defineProps({
   },
 });
 
+// 站内作者链接补上 base，外链保持原样
+function resolveAuthorLink(link) {
+  if (!link) return link;
+  return link.startsWith("/") ? withBase(link) : link;
+}
+
 // 初始化文章元数据信息
 const { theme, page } = useData();
 const data = reactive({
   isOriginal: props.article?.isOriginal ?? true,
   author: props.article?.author ?? theme.value.articleMetadataConfig.author,
-  authorLink:
-    props.article?.authorLink ?? theme.value.articleMetadataConfig.authorLink,
+  authorLink: resolveAuthorLink(
+    props.article?.authorLink ?? theme.value.articleMetadataConfig.authorLink
+  ),
   showViewCount: theme.value.articleMetadataConfig?.showViewCount ?? false,
   viewCount: 0,
   date: new Date(props.article.timestamp),
-  categories: props.article?.categories ?? [],
+  categories:
+    props.article?.categories?.length
+      ? props.article.categories
+      : props.article?.category
+        ? [props.article.category]
+        : [],
   tags: props.article?.tags ?? [],
   showCategory: props.showCategory,
 });

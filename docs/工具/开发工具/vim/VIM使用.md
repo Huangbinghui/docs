@@ -1,3 +1,10 @@
+---
+title: VIM使用
+categories:
+  - 工具
+date: '2024-11-28'
+description: Vim 编辑器使用指南
+---
 ## 常用模式
 
 normal、insert、visual

@@ -1,3 +1,10 @@
+---
+title: TypeScript
+categories:
+  - 前端
+date: '2026-03-05'
+description: TypeScript 学习笔记
+---
 # 类型声明
 
 ```typescript
@@ -7,6 +14,7 @@ let a:number
 function sum(x:number, y:number):number{
   return x + y
 }
+
 ```
 
 # 类型推断

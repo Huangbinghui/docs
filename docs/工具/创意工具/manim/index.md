@@ -3,6 +3,9 @@ title: ManimGL工具使用笔记
 titleTemplate: ManimGL 代码生成演示视频和图片
 description: ManimGL 代码生成演示视频和图片
 editLink: true
+categories:
+  - 工具
+date: '2024-08-16'
 ---
 
 # 快速入门 
