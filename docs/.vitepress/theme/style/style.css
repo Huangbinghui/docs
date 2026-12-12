@@ -168,3 +168,73 @@
 .VPSocialLinks.VPNavBarSocialLinks.social-links {
   margin-right: 0;
 }
+
+/**
+ * Component: 侧边栏折叠
+ * -------------------------------------------------------------------------- */
+
+html.vp-sidebar-collapsed {
+  --vp-sidebar-width: 0px;
+}
+
+@media (min-width: 960px) {
+  /* 收起后隐藏侧边栏本体 */
+  html.vp-sidebar-collapsed .VPSidebar {
+    display: none;
+  }
+
+  /* 内容区不再为侧边栏留位 */
+  html.vp-sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: 0;
+  }
+
+  /* 导航栏回到「无侧边栏」布局：标题回常规流、容器居中、背景补齐 */
+  html.vp-sidebar-collapsed .VPNavBar.has-sidebar {
+    background-color: var(--vp-nav-bg-color);
+  }
+
+  html.vp-sidebar-collapsed .VPNavBar.has-sidebar .wrapper {
+    padding: 0;
+  }
+
+  html.vp-sidebar-collapsed .VPNavBar.has-sidebar .container {
+    max-width: calc(var(--vp-layout-max-width) - 64px);
+  }
+
+  html.vp-sidebar-collapsed .VPNavBar.has-sidebar .title {
+    position: static;
+    width: auto;
+    padding: 0;
+  }
+
+  /* 正文居中，行宽与无侧边栏页面一致 */
+  html.vp-sidebar-collapsed .VPDoc.has-sidebar .container {
+    display: flex;
+    justify-content: center;
+    max-width: 992px;
+  }
+
+  html.vp-sidebar-collapsed .VPDoc.has-sidebar .content {
+    max-width: 752px;
+  }
+
+  /* 收起后恢复页脚 */
+  html.vp-sidebar-collapsed .VPFooter.has-sidebar {
+    display: block;
+  }
+}
+
+@media (min-width: 1440px) {
+  html.vp-sidebar-collapsed .VPContent.has-sidebar {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  html.vp-sidebar-collapsed .VPDoc.has-sidebar .content {
+    max-width: 784px;
+  }
+
+  html.vp-sidebar-collapsed .VPDoc.has-sidebar .container {
+    max-width: 1104px;
+  }
+}
