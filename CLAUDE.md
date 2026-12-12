@@ -127,6 +127,17 @@ node scripts/normalize-frontmatter.mjs --refresh-dates   # 强制按 git 历史�
   复利只发生在 L4，写不出可执行动作就等于没复盘。
 - 索引页用 `<MistakeBook />` 渲染，数据来自 `docs/.vitepress/theme/mistakes.data.js`。
 
+## 侧边栏折叠（阅读模式）
+
+- 桌面端可收起侧边栏，状态存 `localStorage` 键 `docs:sidebar-collapsed`，
+  折叠时给 `<html>` 加 class `vp-sidebar-collapsed`。
+- 三处要一起改，缺一不可：
+  1. `docs/.vitepress/theme/components/SidebarToggle.vue`——按钮组件（挂在 `Layout.vue` 的 `#layout-top` 插槽）；
+  2. `docs/.vitepress/theme/style/style.css` 末尾「Component: 侧边栏折叠」样式段——隐藏 `.VPSidebar`、
+     清 `.VPContent.has-sidebar` 左内边距、把正文恢复成「无侧边栏」版式（752px / ≥1440px 时 784px）；
+  3. `docs/.vitepress/config/head.js` 的内联脚本——首屏前恢复折叠态，避免刷新闪烁。
+- 移动端（<960px）不显示按钮，继续用 VitePress 自带的抽屉菜单。
+
 ## 注意事项
 
 - 项目使用 pnpm 作为包管理器，请勿使用 npm 或 yarn

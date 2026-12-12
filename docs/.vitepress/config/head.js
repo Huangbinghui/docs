@@ -29,4 +29,14 @@ export const head = [
             href: base + "apple-touch-icon.png",
         },
     ],
+    // 侧边栏折叠状态提前落盘，避免刷新时先渲染出侧边栏再收起
+    [
+        "script",
+        {},
+        `try {
+  if (localStorage.getItem('docs:sidebar-collapsed') === '1') {
+    document.documentElement.classList.add('vp-sidebar-collapsed')
+  }
+} catch (e) {}`,
+    ],
 ]
